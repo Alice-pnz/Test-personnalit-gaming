@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test de personnalité vidéoludique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Projet personnel · Gaming & orientation</div>
+      <h1>Quel profil vidéoludique révèle tes compétences ?</h1>
+      <p class="subtitle">
+        Réponds aux questions, découvre ta personnalité de joueur et obtiens des
+        soft skills utiles pour ton CV ou un entretien.
+      </p>
+    </header>
+
+    <main>
+      <section id="home" class="card">
+        <h2>Comment fonctionne le test ?</h2>
+        <div class="start-grid">
+          <div class="mini-card">
+            <h3>Étape 1</h3>
+            <p>40 questions communes pour identifier ta grande catégorie.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Étape 2</h3>
+            <p>10 questions spécifiques selon ta catégorie dominante.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Résultat</h3>
+            <p>Ton profil final, le jeu associé et tes soft skills à valoriser.</p>
+          </div>
+        </div>
+        <button class="primary-btn" onclick="startTest()">Commencer le test</button>
+      </section>
+
+      <section id="quiz" class="card hidden">
+        <div class="progress-wrapper">
+          <div class="progress-info">
+            <span id="phaseLabel">Questions communes</span>
+            <span id="counter">1 / 50</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+        <h2 id="questionTitle" class="question-title"></h2>
+        <div id="options" class="options"></div>
+        <button class="back-btn" onclick="goBack()">Retour</button>
+      </section>
+
+      <section id="result" class="card hidden"></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
